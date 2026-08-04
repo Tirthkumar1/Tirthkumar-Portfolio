@@ -53,14 +53,14 @@ export type Profile = {
 
 export const profile: Profile = {
   name: "Tirthkumar Bodar",
-  tagline: "Digital engineering student & front-end developer",
+  tagline: "Digital engineering student & full-stack developer",
   location: "Weimar, Germany",
   nationality: "Indian",
   email: "bodar.tirth@gmail.com",
   phone: "+49 1573 4109519",
   availability: "Open to full-time roles and freelance collaborations",
   about:
-    "Digital Engineering master's student with a civil engineering foundation and a passion for crafting immersive, responsive web experiences. Blends analytical thinking with modern front-end tooling to build products that feel polished and intuitive.",
+    "Digital Engineering master's student with a civil engineering foundation and a passion for building across the stack. Blends analytical thinking with modern full-stack tooling to ship software, websites, and mobile apps that feel polished and intuitive.",
   languages: [
     { name: "Gujarati", level: "Native" },
     { name: "English", level: "C1" },
@@ -74,6 +74,17 @@ export const profile: Profile = {
 };
 
 export const experiences: Experience[] = [
+  {
+    role: "Founder",
+    company: "Indi-Techs",
+    timeframe: "2025 - Present",
+    location: "Weimar, Germany",
+    highlights: [
+      "Founded an independent apps studio building focused, practical mobile and web apps rather than feature-bloated ones.",
+      "Shipped WordFever, a competitive word-chaining game with multi-language support (English, German, Gujarati, Hindi), and PromptVault, an AI prompt gallery for discovering and sharing AI-generated image prompts.",
+      "Own product direction, design, and development end-to-end, prioritising speed, privacy, and accessibility.",
+    ],
+  },
   {
     role: "Front Desk Associate",
     company: "Boutique-Hotel Amalienhof",
@@ -118,28 +129,28 @@ export const education: Education[] = [
 
 export const projects: Project[] = [
   {
-    name: "Modern Bank Website",
-    timeframe: "Nov 2024",
-    description:
-      "Crafted a modern banking landing page with responsive layouts, interactive cards, and real-time sentiment animations tied into Sentry monitoring.",
-    tech: ["React", "Tailwind CSS", "Sentry"],
-    link: "https://bodar-webs.netlify.app/",
-  },
-  {
-    name: "iPhone 15 Launch Experience",
-    timeframe: "Oct - Nov 2024",
-    description:
-      "Built a storytelling product page featuring GSAP-driven motion, Three.js 3D models, and micro-interactions optimised for modern browsers.",
-    tech: ["React", "Three.js", "GSAP", "Tailwind CSS"],
-    link: "https://brilliant-brigadeiros-41c384.netlify.app/",
-  },
-  {
-    name: "Bloomscape Garden Services",
+    name: "SAMP Events",
     timeframe: "2025",
     description:
-      "Marketing site for a gardening brand, built with a NEXT+Typescript stack and tailored animations to present services.",
-    tech: ["NEXT", "Typescript", "Tailwind CSS"],
-    link: "http://jens-gardening.netlify.app/",
+      "Booking and planning platform for an event company in Germany specialising in multicultural festivals, concerts, and celebrations, from Diwali nights to Oktoberfest, with corporate and private event enquiries built in.",
+    tech: ["Next.js", "React", "Tailwind CSS"],
+    link: "https://sampevents.com/",
+  },
+  {
+    name: "Viro Ke Vir Indian Party",
+    timeframe: "2025",
+    description:
+      "Official bilingual (English/Hindi) website for a registered political party in Gujarat, India, covering its ideology, campaigns, team, and news across About, Media, and Events sections.",
+    tech: ["Next.js", "React", "Tailwind CSS"],
+    link: "https://virokevirindianparty.org/",
+  },
+  {
+    name: "Indi-Techs",
+    timeframe: "2025 - Present",
+    description:
+      "Studio site for Indi-Techs, my independent apps studio, showcasing WordFever and PromptVault and the studio's philosophy of shipping fast, focused, privacy-first apps.",
+    tech: ["React Native", "Next.js"],
+    link: "https://indi-techs.netlify.app/",
   },
 ];
 
@@ -151,22 +162,25 @@ export const skills: SkillGroup[] = [
       "CSS",
       "Tailwind CSS",
       "JavaScript (ES6+)",
+      "TypeScript",
       "React",
       "Next.js",
-      "React Native",
       "Vue.js",
       "GSAP",
       "Three.js",
-      "TypeScript",
     ],
+  },
+  {
+    title: "Mobile",
+    items: ["React Native", "Android"],
+  },
+  {
+    title: "Backend & Software",
+    items: ["Java", "Python", "Machine Learning", "Natural Language Processing", "Docker", "Git"],
   },
   {
     title: "Design & Product",
     items: ["Figma", "Web design", "Locofy", "WordPress"],
-  },
-  {
-    title: "Backend & Data",
-    items: ["Java", "Python", "Machine Learning", "Natural Language Processing", "Docker", "Git"],
   },
   {
     title: "Engineering Tools",

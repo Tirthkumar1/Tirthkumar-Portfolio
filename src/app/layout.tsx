@@ -17,11 +17,11 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Tirthkumar Bodar | Portfolio",
   description:
-    "Digital engineering student and front-end developer crafting immersive, performant web experiences.",
+    "Digital engineering student and full-stack developer building software, websites, and mobile apps.",
   openGraph: {
     title: "Tirthkumar Bodar | Portfolio",
     description:
-      "Digital engineering student and front-end developer crafting immersive, performant web experiences.",
+      "Digital engineering student and full-stack developer building software, websites, and mobile apps.",
     type: "website",
   },
   icons: {
