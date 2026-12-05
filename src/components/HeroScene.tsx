@@ -19,6 +19,7 @@ const DRACO_PATH = "/draco/";
 
 /**
  * Interactive 3D hero (model built in Blender, see hero-3d/build_scene.py).
+ * Not shown on phones (below the md breakpoint) at all.
  * Shows a still render first; on larger screens with WebGL and no
  * reduced-motion preference, loads three.js after the page is idle and fades
  * the live scene in. The floating app tiles open their app pages on click.
@@ -270,7 +271,9 @@ export function HeroScene({ links, alt, hint, credit }: HeroSceneProps) {
   }, []);
 
   return (
-    <figure className="relative mx-auto aspect-[4/5] w-full max-w-[420px] lg:max-w-none">
+    // Phones get nothing: display:none plus a lazy (non-preloaded) still
+    // means neither the image nor three.js / the model is ever fetched there.
+    <figure className="relative mx-auto hidden aspect-[4/5] w-full max-w-[420px] md:block lg:max-w-none">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-8 bottom-6 top-1/3 -z-10 rounded-full bg-sky-500/20 blur-3xl"
@@ -279,7 +282,6 @@ export function HeroScene({ links, alt, hint, credit }: HeroSceneProps) {
         src={STILL_URL}
         alt={alt}
         fill
-        priority
         sizes="(min-width: 1024px) 420px, 80vw"
         className={`object-contain transition-opacity duration-700 ${live ? "opacity-0" : "opacity-100"}`}
       />
