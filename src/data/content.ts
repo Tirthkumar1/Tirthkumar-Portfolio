@@ -12,8 +12,10 @@ export type Experience = {
   role: string;
   company: string;
   timeframe: string;
-  location: string;
+  location?: string;
   highlights: string[];
+  /** the job I'm in right now: its timeline dot pulses */
+  current?: boolean;
 };
 
 export type Education = {
@@ -130,7 +132,7 @@ const techSkills = {
   frontend: ["HTML", "CSS", "Tailwind CSS", "JavaScript (ES6+)", "TypeScript", "React", "Next.js", "Vue.js", "GSAP", "Three.js"],
   mobile: ["React Native", "Android"],
   backend: ["Java", "Python", "Machine Learning", "Natural Language Processing", "Docker", "Git"],
-  tools: ["Matlab/Simulink", "AnyLogic", "Microsoft Office"],
+  tools: ["AutoCAD", "Revit", "Matlab/Simulink", "AnyLogic", "Microsoft Office"],
 };
 
 const en: Content = {
@@ -223,11 +225,12 @@ const en: Content = {
     entries: [
       {
         role: "Receptionist",
-        company: "DORMERO Hotel Weimar (95 rooms)",
+        company: "DORMERO Hotel Weimar",
         timeframe: "Aug 2026 - Present",
         location: "Weimar, Germany",
+        current: true,
         highlights: [
-          "Handle check-in and check-out and act as the point of contact for national and international guests.",
+          "Handle check-in and check-out at the 95-room hotel and act as the point of contact for national and international guests.",
           "Manage reservations, guest requests, and phone enquiries.",
           "Take care of billing and cash reconciliation.",
         ],
@@ -263,6 +266,16 @@ const en: Content = {
           "Founded an independent apps studio building focused, practical mobile and web apps rather than feature-bloated ones.",
           "Launched PromptVault, an AI prompt gallery for discovering and sharing AI-generated image prompts, live on Google Play. WordFever, a competitive word-chaining game in English, German, Gujarati, and Hindi, is in review, and the puzzle game Mithai Match is coming soon.",
           "Own product direction, design, and development end-to-end, prioritising speed, privacy, and accessibility.",
+        ],
+      },
+      {
+        role: "Research & Marketing Assistant",
+        company: "Jens Wittig Christian",
+        timeframe: "Dec 2023 - Aug 2025",
+        highlights: [
+          "Researched and collected data on art galleries around the world and organised it for outreach.",
+          "Supported day-to-day marketing activities.",
+          "Proposed new marketing ideas and approaches to widen reach.",
         ],
       },
       {
@@ -429,11 +442,12 @@ const de: Content = {
     entries: [
       {
         role: "Rezeptionist",
-        company: "DORMERO Hotel Weimar (95 Zimmer)",
+        company: "DORMERO Hotel Weimar",
         timeframe: "Aug. 2026 - heute",
         location: "Weimar, Deutschland",
+        current: true,
         highlights: [
-          "Check-in und Check-out sowie Ansprechpartner für nationale und internationale Gäste.",
+          "Check-in und Check-out im Haus mit 95 Zimmern sowie Ansprechpartner für nationale und internationale Gäste.",
           "Bearbeitung von Reservierungen, Gästeanfragen und Telefonaten.",
           "Rechnungsstellung und Kassenabrechnung.",
         ],
@@ -469,6 +483,16 @@ const de: Content = {
           "Gründung eines unabhängigen App-Studios für fokussierte, praxisnahe Mobile- und Web-Apps statt überladener Produkte.",
           "Veröffentlicht: PromptVault, eine Galerie zum Entdecken und Teilen von KI-Bildprompts, live bei Google Play. WordFever, ein Wortketten-Spiel auf Englisch, Deutsch, Gujarati und Hindi, ist in Prüfung; das Puzzlespiel Mithai Match erscheint demnächst.",
           "Verantwortung für Produktausrichtung, Design und Entwicklung von Anfang bis Ende – mit Fokus auf Geschwindigkeit, Datenschutz und Barrierefreiheit.",
+        ],
+      },
+      {
+        role: "Assistent Recherche & Marketing",
+        company: "Jens Wittig Christian",
+        timeframe: "Dez. 2023 - Aug. 2025",
+        highlights: [
+          "Recherche und Erfassung von Daten zu Kunstgalerien weltweit, aufbereitet für die Kontaktaufnahme.",
+          "Unterstützung bei laufenden Marketingaktivitäten.",
+          "Entwicklung neuer Marketingideen und -ansätze für mehr Reichweite.",
         ],
       },
       {

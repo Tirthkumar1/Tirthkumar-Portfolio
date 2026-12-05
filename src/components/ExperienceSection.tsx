@@ -18,7 +18,14 @@ export function ExperienceSection({
               key={`${experience.company}-${experience.role}`}
               className="relative flex flex-col gap-2 pl-8"
             >
-              <span className="absolute left-0 top-1 h-3 w-3 -translate-x-1/2 rounded-full border border-sky-300/60 bg-slate-900" />
+              {experience.current ? (
+                <span className="absolute left-0 top-1 flex h-3 w-3 -translate-x-1/2">
+                  <span className="absolute inline-flex h-full w-full rounded-full bg-sky-400 opacity-75 motion-safe:animate-ping" />
+                  <span className="relative inline-flex h-3 w-3 rounded-full border border-sky-200 bg-sky-400" />
+                </span>
+              ) : (
+                <span className="absolute left-0 top-1 h-3 w-3 -translate-x-1/2 rounded-full border border-sky-300/60 bg-slate-900" />
+              )}
               <p className="text-xs uppercase tracking-[0.25em] text-slate-400">
                 {experience.timeframe}
               </p>
@@ -26,7 +33,9 @@ export function ExperienceSection({
                 {experience.role}
               </h3>
               <p className="text-slate-300">
-                {experience.company} - {experience.location}
+                {experience.location
+                  ? `${experience.company} - ${experience.location}`
+                  : experience.company}
               </p>
               <ul className="max-w-3xl space-y-2 text-sm text-slate-300">
                 {experience.highlights.map((highlight) => (
